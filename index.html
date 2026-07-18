@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🪖 坦克大战 - Tank Battle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🪖 坦克大战</h1>
+        <p class="subtitle">经典红白机风格 · 双人对战</p>
+
+        <div class="info">
+            <div class="player" id="p1-info">
+                <span class="label" style="color:#ffd700">玩家 1 · 黄色</span>
+                <span class="keys">WASD 移动 · F 射击</span>
+                <div class="hp" id="p1-hp"></div>
+            </div>
+            <div class="vs">VS</div>
+            <div class="player" id="p2-info">
+                <span class="label" style="color:#c0c0c0">玩家 2 · 灰色</span>
+                <span class="keys">方向键 移动 · Enter 射击</span>
+                <div class="hp" id="p2-hp"></div>
+            </div>
+        </div>
+
+        <canvas id="game" width="600" height="600"></canvas>
+
+        <div class="footer">
+            <button id="restart">🔄 重新开始</button>
+            <span id="status">按任意键开始战斗</span>
+        </div>
+
+        <details class="howto">
+            <summary>📖 玩法说明</summary>
+            <ul>
+                <li>两位玩家在同一台电脑上对战，先击毁对方 3 次生命值者获胜</li>
+                <li>砖墙（橙色）可被子弹击毁，钢墙（灰色）无法破坏</li>
+                <li>每个玩家同屏最多 3 发子弹，子弹击中坦克后造成 1 点伤害</li>
+                <li>坦克被击中后有 1 秒无敌闪烁时间</li>
+            </ul>
+        </details>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
